@@ -18,23 +18,25 @@ El proyecto busca simular un sistema real de gestión de reclutamiento, integran
 
 ## 🚀 Características
 
-- **Autenticación de usuarios** con Firebase Authentication  
-- **Registro con roles** (Candidato o Entrevistador)  
-- **Visualización de ofertas laborales** desde API externa  
-- **Sistema de aplicaciones** para candidatos  
-- **Gestión de postulaciones** para entrevistadores  
-- **Interfaz moderna** con Material Design  
+- ** Autenticación de usuarios** con Firebase Authentication  
+- ** Registro con roles** (Candidato o Entrevistador)  
+- ** Visualización de ofertas laborales** desde API externa  
+- ** Sistema de aplicaciones** para candidatos  
+- ** Gestión de postulaciones** para entrevistadores  
+- ** Interfaz moderna** con Material Design  
 
 ---
 
 ## 📱 Funcionalidades por Rol
 
-### 👤 Candidatos
+### Candidatos
+
 - Explorar ofertas laborales disponibles  
 - Aplicar a ofertas de interés  
 - Ver historial de aplicaciones en "Mis Aplicaciones"  
 
-### 👨‍💼 Entrevistadores
+### Entrevistadores
+
 - Visualizar todas las ofertas laborales  
 - Revisar candidatos por oferta  
 - Aprobar o rechazar postulaciones  
@@ -51,6 +53,6 @@ El proyecto busca simular un sistema real de gestión de reclutamiento, integran
 ## 🔧 Instalación y Ejecución
 
 1. Clona el repositorio desde GitHub usando el enlace: `git clone https://github.com/Rebe155/deafio3_DSM.git`  
-2. Abre el proyecto en Android Studio.  
-3. Ejecuta la aplicación en un emulador o dispositivo físico conectado a tu computadora.  
+2. Abre el proyecto en **Android Studio**.  
+3. Ejecuta la aplicación en un **emulador** o **dispositivo físico** conectado a tu computadora.  
 4. Navega por la aplicación y prueba las funcionalidades de candidatos y entrevistadores según tu rol seleccionado.  
