@@ -19,7 +19,6 @@ okhttp = "4.12.0"
 lifecycle = "2.8.2"
 coroutines = "1.8.0"
 roomKtx = "2.8.3"
-# Eliminamos firebaseDatabase ya que BoM maneja las versiones
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -43,7 +42,6 @@ lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-view
 lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycle" }
 kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
 kotlinx-coroutines-play-services = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-play-services", version.ref = "coroutines" }
-# Sin versión específica - BoM manejará la versión
 firebase-database = { group = "com.google.firebase", name = "firebase-database-ktx" }
 androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "roomKtx" }
 
